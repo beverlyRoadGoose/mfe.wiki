@@ -17,6 +17,8 @@ All the results are made available to the front end via to rest end points:
 - `/top` to get the top movies of all time.
 - `/popular` to get the popular movies at the time the request was made.
 
+There is a swagger documentation of the backend available [here](https://movies-be.herokuapp.com/swagger-ui.html#/)
+
 Both endpoints support offsets to enable querying the lists from different points - rather than always querying the full list at once, a client can get the result in bits, and call back for more movies if/when needed. The front end application takes advantage of this to create an endless scroll effect. 
 
 The whole application could have been developed on just the front end, but I chose to split the networking logic into the java backend to take advantage of its strong typing, scoping, object orientation and exception handling especially for the network calls.
