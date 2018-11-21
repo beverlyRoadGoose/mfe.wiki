@@ -1,4 +1,4 @@
-The application is a small app that interfaces with [The Movie Database](https://www.themoviedb.org/) API, to present to a user the current popular movies & the top movies of al time. A user can also view a few tails about each movie on a dedicated page.
+The application is a small app that interfaces with [The Movie Database](https://www.themoviedb.org/) API, to present to a user the current popular movies & the top movies of all time. A user can also view a few tails about each movie on a dedicated page.
 
 The app is split into 2 parts:
 - The front end, which is this repository, written in Javascript & Handlebars, using the [EmberJS](https://www.emberjs.com/) framework.
