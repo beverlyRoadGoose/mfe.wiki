@@ -2,7 +2,7 @@ The application is a small app that interfaces with [The Movie Database](https:/
 
 The app is split into 2 parts:
 - The front end, which is this repository, written in Javascript & Handlebars, using the [EmberJS](https://www.emberjs.com/) framework.
-- The Backend, which can be found in [this repository](https://github.com/beverlyRoadGoose/mbe), written in Java, using the [Spring](https://spring.io/) framework.
+- The Backend, which can be found in [this repository](https://github.com/beverlyRoadGoose/mbe), written in Java, using the [Spring](https://spring.io/) framework. A kotlin version of the backend can also be found in [this repository](https://github.com/beverlyRoadGoose/mbe-kotlin).
 
 Both parts of the application are hosted separately on [Heroku](https://www.heroku.com/):
 - [Front End](https://movies-fe.herokuapp.com/)
